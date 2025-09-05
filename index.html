@@ -5,38 +5,402 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Site ZPE</title>
     <link rel="stylesheet" href="./styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
 </head>
 <body>
 <header class="header">
-  <div class="container">
+  <div class="container header__inner">
     <div class="logo">
-      <img src="./assets/img/ZPE - maranhão---02 2.png" alt="" />
+      <img src="./assets/img/ZPE - maranhão---02 2.png" alt="ZPE Maranhão" />
     </div>
-    <nav class="nav">
+
+    <!-- NAV DESKTOP -->
+    <nav class="nav" aria-label="Principal">
       <ul class="nav-list">
-        <li class="nav-item">
-          <a href="#" class="nav-link">Início</a>
-        </li>
-        <li class="nav-item">
-          <a href="#" class="nav-link">Benefícios</a>
-        </li>
-        <li class="nav-item">
-          <a href="#" class="nav-link">Estrutura</a>
-        </li>
-        <li class="nav-item">
-          <a href="#" class="nav-link">Notícias</a>
-        </li>
-        <li class="nav-item">
-          <a href="#" class="nav-link">Documentos</a>
-        </li>
+        <li class="nav-item"><a href="#" class="nav-link">Início</a></li>
+        <li class="nav-item"><a href="#" class="nav-link">Benefícios</a></li>
+        <li class="nav-item"><a href="#" class="nav-link">Estrutura</a></li>
+        <li class="nav-item"><a href="#" class="nav-link">Notícias</a></li>
+        <li class="nav-item"><a href="#" class="nav-link">Documentos</a></li>
       </ul>
     </nav>
+
     <a href="#" class="contact-button">Fale conosco</a>
+
+    <!-- BOTÃO MOBILE -->
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">
+      <img class="icon-burger" src="./assets/icon/barra.png" alt="Abrir menu">
+      <img class="icon-close"  src=" #" alt="Fechar menu">
+    </button>
+  </div>
+
+  <!-- SHEET MOBILE -->
+  <div id="mobile-menu" class="mobile-menu" role="dialog" aria-modal="true" aria-label="Menu">
+    <div class="mobile-menu__bar">
+      <span><img src="./assets/img/ZPE - maranhão---02 2.png" alt=""></span>
+    </div>
+    <nav class="mobile-menu__content">
+      <a href="#">Início</a>
+      <a href="#">Benefícios</a>
+      <a href="#">Estrutura</a>
+      <a href="#">Notícias</a>
+      <a href="#">Documentos</a>
+      <a href="#">Fale conosco</a>
+    </nav>
   </div>
 </header>
+
 <main>
-  <div class="banner">
-    <img src="./assets/img/img-polution.png" alt="">
-  </div>
+  <section class="banner">
+    <img src="./assets/img/Subtract.png" class="img3" alt="img 3">
+    <img src="./assets/img/Rectangle 188.png" class="img2" alt="img 2">
+    <img src="./assets/img/img-polution.png" class="img1" alt="img de fundo">
+
+    <div class="banner-content">
+      <img src="./assets/img/ZPE - maranhão---02 3.png" alt="Logo ZPE" class="banner-logo">
+      <div class="banner-info">
+        <a href="tel:08009000000" class="banner-button"><img src="./assets/icon/tel.png" alt="Telefone" class="button-icon">0800 9000 000</a>
+        <a href="mailto:zpemaranhao@ma.gov.br" class="banner-button email-button"><img src="./assets/icon/email.png" alt="Email" class="button-icon">zpemaranhao@ma.gov.br</a>
+      </div>
+    </div>
+  </section>
+  <section class="quem-somos" id="sobre">
+    <div class="container">
+      <div class="col-text">
+        <span class="QS">Quem somos ?</span>
+        <h2>Conheça a ZPE maranhão</h2>
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+          tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
+          veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
+          commodo consequat. Duis aute irure dolor in reprehenderit in voluptate
+          velit esse cillum dolore eu fugiat nulla pariatur.
+        </p>
+      </div>
+
+      <div class="col-media">
+        <img
+          src="./assets/img/imgSeta.png"
+          alt="Estruturas industriais"
+          class="media-img"
+        />
+      </div>
+    </div>
+  </section>
+  <section class="nossos-objetivos" id="objetivos">
+    <div class="objetivos-header">
+        <span class="pill-obj">Nossos Objetivos</span>
+        <h2>Entenda nossos objetivos</h2>
+
+        <div class="cards">
+          <article class="card">
+            <div class="bloco-card">
+                <img src="./assets/img/background.png" class="background" alt="nossa missão">
+                <img src="./assets/icon/icone-missao.png" alt="icone missão">
+                <h3>Missão</h3>
+                <p>
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+                  tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
+                  veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
+                  commodo consequat. Duis aute irure dolor in reprehenderit in voluptate
+                  velit esse cillum dolore eu fugiat nulla pariatur.
+                </p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="bloco-card">
+                <img src="./assets/img/background.png" class="background" alt="nossa visão">
+                <img src="./assets/icon/icone-visao.png" alt="icone visão">
+                <h3>Visão</h3>
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+                tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
+                veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
+                commodo consequat. Duis aute irure dolor in reprehenderit in voluptate
+                velit esse cillum dolore eu fugiat nulla pariatur.
+              </p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="bloco-card">
+                <img src="./assets/img/background.png" class="background" alt="nossa visão">
+                <img src="./assets/icon/icone-valores.png" alt="icone valores">
+                <h3>Valores</h3>
+                <p>
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+                  tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
+                  veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
+                  commodo consequat. Duis aute irure dolor in reprehenderit in voluptate
+                  velit esse cillum dolore eu fugiat nulla pariatur.
+                </p>
+            </div>  
+          </article>
+
+        </div>
+    </div>
+  </section>
+  <section class="carrossel-section">
+    <div class="container">
+      <div class="carousel-header">
+        <div class="carousel-title-group">
+          <span class="pill-service">Nossos serviços</span>
+          <h4>Fique por dentro dos serviços que oferecemos</h4>
+        </div>
+        <div class="carousel-nav-buttons">
+          <button class="carousel-button prev">
+            <img src="./assets/icon/arrow-left.png" alt="Anterior" />
+          </button>
+          <button class="carousel-button next">
+            <img src="./assets/icon/arrow-right.png" alt="Próximo" />
+          </button>
+        </div>
+      </div>
+      <div class="carousel-wrapper">
+        <div class="carousel-cards">
+          
+          <div class="carousel-card">
+
+            <img
+              src="./assets/icon/image.png"
+              alt="Ícone de imagem"
+              class="card-icon"
+            />
+            <h3>Lorem ipsum</h3>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+              enim ad minim veniam, quis nostrud exercitation ullamco laboris
+              nisi ut aliquip ex ea commodo consequat.
+            </p>
+            <a href="#" class="saiba-mais-button">Saiba mais</a>
+          </div>
+          <div class="carousel-card">
+            <img
+              src="./assets/icon/image.png"
+              alt="Ícone de imagem"
+              class="card-icon"
+            />
+            <h3>Lorem ipsum</h3>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+              enim ad minim veniam, quis nostrud exercitation ullamco laboris
+              nisi ut aliquip ex ea commodo consequat.
+            </p>
+            <a href="#" class="saiba-mais-button">Saiba mais</a>
+          </div>
+          <div class="carousel-card">
+            <img
+              src="./assets/icon/image.png"
+              alt="Ícone de imagem"
+              class="card-icon"
+            />
+            <h3>Lorem ipsum</h3>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+              enim ad minim veniam, quis nostrud exercitation ullamco laboris
+              nisi ut aliquip ex ea commodo consequat.
+            </p>
+            <a href="#" class="saiba-mais-button">Saiba mais</a>
+          </div>
+          <div class="carousel-card">
+            <img
+              src="./assets/icon/image.png"
+              alt="Ícone de imagem"
+              class="card-icon"
+            />
+            <h3>Lorem ipsum</h3>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+              enim ad minim veniam, quis nostrud exercitation ullamco laboris
+              nisi ut aliquip ex ea commodo consequat.
+            </p>
+            <a href="#" class="saiba-mais-button">Saiba mais</a>
+          </div>
+          <div class="carousel-card">
+            <img
+              src="./assets/icon/image.png"
+              alt="Ícone de imagem"
+              class="card-icon"
+            />
+            <h3>Lorem ipsum</h3>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+              enim ad minim veniam, quis nostrud exercitation ullamco laboris
+              nisi ut aliquip ex ea commodo consequat.
+            </p>
+            <a href="#" class="saiba-mais-button">Saiba mais</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="nossa-diretoria">
+    <div class="diretoria-header">
+      <span class="pill-diretoria">Nossa diretoria</span>
+      <h2>Conheça nossa diretoria</h2>
+    </div>
+    <div class="diretoria-cards-container">
+      <div class="diretoria-card">
+        <img src="./assets/img/foto1.png" alt="Membro da diretoria 1" class="diretoria-img">
+        <div class="diretoria-info">
+          <div class="diretoria-text-content">
+            <h3>Lorem ipsum dolo</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+          </div>
+        </div>
+      </div>
+      <div class="diretoria-card reverse">
+        <div class="diretoria-info">
+          <div class="diretoria-text-content">
+            <h3>Lorem ipsum dolo</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+          </div>
+        </div>
+        <img src="./assets/img/foto2.png" alt="Membro da diretoria 2" class="diretoria-img">
+      </div>
+      <div class="diretoria-card">
+        <img src="./assets/img/foto3.png" alt="Membro da diretoria 3" class="diretoria-img">
+        <div class="diretoria-info">
+          <div class="diretoria-text-content">
+            <h3>Lorem ipsum dolo</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="nossos-parceiros">
+    
+    <div class="container">
+      <div class="parceiros-header">
+        <div class="parceiros-title-group">
+          <span class="pill-parceiros">Nossos parceiros</span>
+          <h2>Conheça as empresas que fazem parcerias conosco</h2>
+        </div>
+        <a href="#" class="parceiros-button">Seja um parceiro também <img src="./assets/icon/Arrow 3.png" alt="Seta para cima"></a>
+      </div>
+      <div class="parceiros-grid">
+        <div class="parceiro-card">
+          <img src="./assets/img/Empresa1.png" alt="Modomus Architecture">
+        </div>
+        <div class="parceiro-card">
+          <img src="./assets/img/Empresa2.png" alt="The Creative Corner">
+        </div>
+        <div class="parceiro-card">
+          <img src="./assets/img/Empresa3.png" alt="Read and Speak">
+        </div>
+        <div class="parceiro-card">
+          <img src="./assets/img/Empresa4.png" alt="Steps">
+        </div>
+        <div class="parceiro-card">
+          <img src="./assets/img/Empresa5.png" alt="Logistics">
+        </div>
+        <div class="parceiro-card">
+          <img src="./assets/img/Empresa6.png" alt="North Works">
+        </div>
+        <div class="parceiro-card">
+          <img src="./assets/img/Empresa7.png" alt="Stimulus">
+        </div>
+        <div class="parceiro-card">
+          <img src="./assets/img/Empresa8.png" alt="Cargox">
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="contact-section">
+    <div class="contact-diagonal-bg"></div>
+    <div class="container contact-container">
+      <div class="contact-info-column">
+        <span class="pill-contact">Fale conosco</span>
+        <h2>Entre em contato conosco para tirar suas dúvidas</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+        <div class="info-cards-container">
+          <div class="info-card">
+            <img src="./assets/icon/loc.png" alt="Localização" class="info-icon">
+            <p>Endereço<br/>ullamco laboris nisi ut aliquip ex ea commodo consequat</p>
+          </div>
+          <div class="info-card">
+            <img src="./assets/icon/hora.png" alt="Horário" class="info-icon">
+            <p>Horários<br/>ullamco laboris nisi ut aliquip ex ea commodo consequat</p>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form-column">
+        <form class="contact-form">
+          <input type="text" placeholder="Nome" class="form-input">
+          <input type="email" placeholder="E-mail" class="form-input">
+          <input type="text" placeholder="Assunto" class="form-input">
+          <textarea placeholder="Mensagem ..." class="form-textarea"></textarea>
+          <button type="submit" class="form-button">Enviar</button>
+        </form>
+      </div>
+    </div>
+  </section>
+  <section class="map-section">
+    <img src="./assets/img/mapa.png" alt="Mapa" class="map-image">
+  </section>
+  <section class="contact-cta">
+    <div class="container contact-cta-container">
+      <div class="cta-text">
+        <h3>Entre em contato com nossa equipe</h3>
+        <p>Para mais informações, consulte nossos canais de comunicação. Estamos disponíveis através do nosso número de contato e e-mail para atender as suas dúvidas, fornecer suporte e garantir que você tenha toda a assistência necessária.</p>
+      </div>
+      <div class="cta-actions">
+        <a href="tel:00010000000" class="cta-pill"><img src="./assets/icon/tel.png" alt="Telefone">(00) 0000-0000</a>
+        <a href="mailto:zpemaranhao@ma.gov.br" class="cta-pill light"><img src="./assets/icon/email.png" alt="Email">zpemaranhao@ma.gov.br</a>
+      </div>
+    </div>
+  </section>
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <img src="./assets/img/zpe.png" alt="ZPE Maranhão" class="footer-logo">
+        </div>
+        <div class="footer-col">
+          <h4>Menu</h4>
+          <ul>
+            <li><a href="#">Início</a></li>
+            <li><a href="#">Benefícios</a></li>
+            <li><a href="#">Estrutura</a></li>
+            <li><a href="#">Notícias</a></li>
+            <li><a href="#">Documentos</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Fale conosco</h4>
+          <ul>
+            <li><a href="#">Formulário</a></li>
+            <li><a href="#">Mapa</a></li>
+            <li><a href="#">Contatos</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Redes sociais</h4>
+          <ul class="footer-socials">
+            <li><a href="#"><img src="./assets/icon/insta.png" alt="Instagram">@zpe_maranhao</a></li>
+            <li><a href="#"><img src="./assets/icon/yout.png" alt="YouTube">@zpe__maranhao</a></li>
+            <li><a href="#"><img src="./assets/icon/face.png" alt="Facebook">zpe.maranhao</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <div class="footer-ati"><img src="./assets/icon/ati.png" alt="ATI Maranhão"></div>
+        <div class="footer-signature">© Todos os direitos reservados. | Governo do Maranhão</div>
+      </div>
+    </div>
+  </footer>
 </main>
+<script src="./script.js"></script>
+</body>
 </html>
